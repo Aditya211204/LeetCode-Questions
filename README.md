@@ -20,6 +20,7 @@
 | [0334-increasing-triplet-subsequence](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0334-increasing-triplet-subsequence) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0455-assign-cookies) |
+| [0643-maximum-average-subarray-i](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -147,4 +148,8 @@
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0881-boats-to-save-people) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
