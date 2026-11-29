@@ -27,6 +27,7 @@
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1480-running-sum-of-1d-array](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1480-running-sum-of-1d-array) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1800-maximum-ascending-subarray-sum) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Aditya211204/LeetCode-Questions/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 ## Hash Table
@@ -134,6 +135,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0238-product-of-array-except-self) |
+| [1480-running-sum-of-1d-array](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1480-running-sum-of-1d-array) |
 ## Quicksort
 |  |
 | ------- |
