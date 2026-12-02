@@ -32,6 +32,7 @@
 | [0989-add-to-array-form-of-integer](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0989-add-to-array-form-of-integer) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1480-running-sum-of-1d-array) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1800-maximum-ascending-subarray-sum) |
@@ -151,6 +152,7 @@
 | [0238-product-of-array-except-self](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0724-find-pivot-index) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1480-running-sum-of-1d-array) |
 ## Quicksort
 |  |
@@ -167,6 +169,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0643-maximum-average-subarray-i](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0904-fruit-into-baskets) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## String
 |  |
 | ------- |
