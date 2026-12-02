@@ -26,6 +26,7 @@
 | [0724-find-pivot-index](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0881-boats-to-save-people](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0881-boats-to-save-people) |
+| [0904-fruit-into-baskets](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0977-squares-of-a-sorted-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0989-add-to-array-form-of-integer) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
@@ -42,6 +43,7 @@
 | [0169-majority-element](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0268-missing-number) |
+| [0904-fruit-into-baskets](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0904-fruit-into-baskets) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1394-find-lucky-integer-in-an-array) |
 ## Binary Search
 |  |
@@ -161,6 +163,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0643-maximum-average-subarray-i](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0643-maximum-average-subarray-i) |
+| [0904-fruit-into-baskets](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0904-fruit-into-baskets) |
 ## String
 |  |
 | ------- |
