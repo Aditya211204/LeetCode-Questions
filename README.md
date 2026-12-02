@@ -21,6 +21,7 @@
 | [0334-increasing-triplet-subsequence](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0334-increasing-triplet-subsequence) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0455-assign-cookies) |
+| [0560-subarray-sum-equals-k](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0724-find-pivot-index) |
@@ -43,6 +44,7 @@
 | [0169-majority-element](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0904-fruit-into-baskets) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1394-find-lucky-integer-in-an-array) |
 ## Binary Search
@@ -147,6 +149,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Aditya211204/LeetCode-Questions/tree/master/1480-running-sum-of-1d-array) |
 ## Quicksort
