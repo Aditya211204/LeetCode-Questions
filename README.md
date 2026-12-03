@@ -67,6 +67,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0009-palindrome-number) |
+| [0172-factorial-trailing-zeroes](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0268-missing-number) |
