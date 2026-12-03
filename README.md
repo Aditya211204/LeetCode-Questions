@@ -15,6 +15,7 @@
 | [0136-single-number](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0268-missing-number) |
@@ -66,6 +67,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0009-palindrome-number) |
+| [0204-count-primes](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0509-fibonacci-number) |
@@ -174,4 +176,24 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
