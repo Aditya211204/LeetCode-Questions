@@ -86,6 +86,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0027-remove-element) |
+| [0125-valid-palindrome](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0455-assign-cookies](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0881-boats-to-save-people) |
@@ -185,6 +186,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0125-valid-palindrome](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0242-valid-anagram) |
 ## Enumeration
 |  |
