@@ -46,6 +46,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0012-integer-to-roman) |
 | [0169-majority-element](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0242-valid-anagram) |
@@ -75,6 +76,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0012-integer-to-roman) |
 | [0172-factorial-trailing-zeroes](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0231-power-of-two) |
@@ -188,6 +190,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0012-integer-to-roman) |
 | [0125-valid-palindrome](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0387-first-unique-character-in-a-string) |
