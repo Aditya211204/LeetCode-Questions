@@ -48,6 +48,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0904-fruit-into-baskets) |
@@ -119,6 +120,7 @@
 | [0056-merge-intervals](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0268-missing-number) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0455-assign-cookies) |
@@ -183,6 +185,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0242-valid-anagram](https://github.com/Aditya211204/LeetCode-Questions/tree/master/0242-valid-anagram) |
 ## Enumeration
 |  |
 | ------- |
